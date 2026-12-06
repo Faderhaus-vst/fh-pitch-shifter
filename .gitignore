@@ -1,0 +1,7 @@
+build/
+.vs/
+*.user
+*.log
+snapshots/
+PbPitchShifter.vst3.zip
+build-test/

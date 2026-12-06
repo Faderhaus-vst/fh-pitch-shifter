@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#ff5fa2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pitch Shifter: tiefe Welle unten, höhere oben, Pfeil nach oben -->
+    <path d="M48 180 C68 150 88 150 108 180 C128 210 148 210 168 180" stroke-opacity="0.45"/>
+    <path d="M48 112 C58 92 68 92 78 112 C88 132 98 132 108 112 C118 92 128 92 138 112 C148 132 158 132 168 112"/>
+    <path d="M204 188 V68"/>
+    <path d="M184 88 L204 68 L224 88"/>
+  </g>
+</svg>
